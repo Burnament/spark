@@ -1,12 +1,16 @@
-site_name: Burnament
-site_description: Reproducible fire models, shared perimeter evidence.
+site_name: "Burnament · Spark"
+site_description: "Spark model context, literature and Burnament integration."
+site_url: https://burnament.github.io/spark/
+repo_url: https://github.com/Burnament/spark
+repo_name: Burnament/spark
 nav:
   - Overview: index.md
+  - Model guide: model.md
+  - Research & citations: literature.md
   - Get started: getting-started.md
   - Shared contract: contract.md
   - Examples & QA: examples.md
   - Coordination: coordination.md
-  - Import ELMFIRE: elmfire-import.md
   - Operations: operations.md
 theme:
   name: material
