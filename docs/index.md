@@ -17,7 +17,7 @@ The 2015 framework paper describes level-set fire-front propagation with configu
 
 !!! info "Integration status · shared tools ready"
     This is the Burnament model integration repository, separate from upstream
-    Spark. Native simulator execution is not implemented here. The example below
+    Spark. Native execution is not verified for this model; see [native setup and access status](native.md). The example below
     uses synthetic polygons and does not measure Spark skill.
 
 [Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
